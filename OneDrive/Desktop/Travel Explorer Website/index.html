@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Explorer Pro</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <header>
+    <h1>🌍 Travel Explorer Pro</h1>
+    <p>Explore destinations with photos, maps, weather, food, hotels & transport</p>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <input type="text" id="destinationInput" placeholder="Enter a city...">
+      <button onclick="exploreDestination()">Explore</button>
+    </section>
+
+    <section id="photoSection">
+      <h2>Destination Photos</h2>
+      <div id="photos"></div>
+    </section>
+
+    <section id="weatherSection">
+      <h2>Weather Information</h2>
+      <div id="weather"></div>
+    </section>
+
+    <section id="mapSection">
+      <h2>Destination Map & Navigation</h2>
+      <div id="map"></div>
+    </section>
+
+    <section id="suggestionsSection">
+      <h2>Travel Suggestions</h2>
+      <div id="suggestions"></div>
+    </section>
+
+    <section id="transportSection">
+      <h2>Transport & Charges</h2>
+      <div id="transport"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-copyright">
+   <p>Copyright &copy; 2025 VAMSHI. All rights reserved.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- Google Maps Places Library -->
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDwy7Qvha1PTygr3o6BgXphd6PcLIieBEk&libraries=places"></script>
